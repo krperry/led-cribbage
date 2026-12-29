@@ -12,7 +12,6 @@ RANKS = {pygame.K_j: JACK, pygame.K_q: QUEEN, pygame.K_k: KING,
          **{getattr(pygame, f"K_{n}"): n for n in range(2, 10)}}
 SUITS = {pygame.K_c: "C", pygame.K_d: "D", pygame.K_h: "H",
          pygame.K_s: "S"}
-CLEAR = (pygame.K_DELETE, pygame.K_BACKSPACE)
 
 
 class PlayChallenger(PlayCribbage):
@@ -55,7 +54,7 @@ class PlayChallenger(PlayCribbage):
     # ---- keys ------------------------------------------------------------
     def command(self, key):
         g = self.game
-        if key in CLEAR:
+        if key == pygame.K_DELETE:
             self.number, self.suit, self.marked = 0, "", set()
             self.app.play("arcade", "key_tone")
             self.say("Clear.")
