@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Cribbage help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Cribbage help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Cribbage by ear</a></li>
+</ul>
+</nav>
+<p>Six-card cribbage for two, for blind and sighted players. You can play it entirely by ear. The original game looks like Fidelity's Gin and Cribbage Challenger of about 1982, with real cards beside the machine. Both kinds of player play the same game by the same rules.</p>
+<p>The extended games have a table with a peg board, a short game, two players at one keyboard, and drills for counting.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-cribbage/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This is made like the Gin and Cribbage Challenger, a machine of about 1982. It plays the other hand and keeps the score. Real cards lay beside it.</p>
+<p>Type a card as on the machine: its number or J, Q, K or A, 0 for the ten, then its suit, C, D, H or S, then Enter. Or go through your cards with the arrow keys and press Enter.</p>
+<p>First choose two cards for the crib, one after the other. Then play your cards in turn. If no card fits, press G for go. Delete clears what you typed.</p>
+<p>W reads your cards, O the count, I the starter and whose crib it is, T the score, and L what you can do.</p>
+<p>The first player with 121 points wins at once, even in the middle of the play. The lower card deals first, and then you take turns.</p>
+<p>Both get six cards and lay two away, face down. These four are the crib. It belongs to the dealer. Then a starter card is turned up. If it is a jack, the dealer gets 2 for his heels.</p>
+<p>In the play you lay down cards in turn and count aloud. Pictures are 10, an ace is 1. The count may not go over 31. If you have no card that fits, say go. The last card before the count starts again brings 1, or 2 if it makes exactly 31.</p>
+<p>Also in the play, a count of 15 brings 2. A second card of the same rank brings 2, a third 6, a fourth 12. The last cards on the table that make a run of three or more, in any order, bring one for each.</p>
+<p>Then the hands are counted, each with the starter: first the other player's, then the dealer's, then the crib. Each way to make 15 brings 2, a pair 2, three alike 6, four alike 12, and a run one for each card. Four cards of one suit in the hand bring 4, or 5 with the starter. In the crib only all five count. The jack of the starter's suit is his nobs, for 1.</p>
+<p>If the loser is more than 30 points behind, it is a skunk.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">2 to 9, 0, J Q K A, then C D H S, Enter</th><td>Choose a card</td></tr>
+<tr><th scope="row">Arrow keys, Enter</th><td>Go through your cards, and choose one</td></tr>
+<tr><th scope="row">G</th><td>Go</td></tr>
+<tr><th scope="row">Delete</th><td>Clear what you typed</td></tr>
+<tr><th scope="row">W</th><td>Your cards</td></tr>
+<tr><th scope="row">O</th><td>The count</td></tr>
+<tr><th scope="row">I</th><td>The starter, and whose crib it is</td></tr>
+<tr><th scope="row">T</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>What you can do now</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well it lays cards away and plays.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li>
+<li><strong>Counting aloud:</strong> each point; totals only. At first each point. Each point says why, or you hear only the totals.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Cribbage:</strong> at a table with a peg board</li>
+<li><strong>Short game to 61:</strong> once around the board</li>
+<li><strong>Cribbage, two players:</strong> for two people at one keyboard. The cards are hidden until the next player presses Enter.</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well it lays cards away and plays.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li>
+<li><strong>Points to win:</strong> 121; 61. At first 121. For the game at the table.</li>
+<li><strong>Counting aloud:</strong> each point; totals only. At first each point. Each point says why, or you hear only the totals.</li>
+<li><strong>Practice:</strong> Count the hand; Find the best card.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<h3 id="cribbage-at-a-table">Cribbage at a table</h3>
+<p>The first player with 121 points wins at once, even in the middle of the play. The lower card deals first, and then you take turns.</p>
+<p>Both get six cards and lay two away, face down. These four are the crib. It belongs to the dealer. Then a starter card is turned up. If it is a jack, the dealer gets 2 for his heels.</p>
+<p>To lay cards away, go to each of the two with the arrow keys, mark it with Space, and press Enter.</p>
+<p>In the play you lay down cards in turn and count aloud. Pictures are 10, an ace is 1. The count may not go over 31. If you have no card that fits, say go. The last card before the count starts again brings 1, or 2 if it makes exactly 31.</p>
+<p>Also in the play, a count of 15 brings 2. A second card of the same rank brings 2, a third 6, a fourth 12. The last cards on the table that make a run of three or more, in any order, bring one for each.</p>
+<p>Then the hands are counted, each with the starter: first the other player's, then the dealer's, then the crib. Each way to make 15 brings 2, a pair 2, three alike 6, four alike 12, and a run one for each card. Four cards of one suit in the hand bring 4, or 5 with the starter. In the crib only all five count. The jack of the starter's suit is his nobs, for 1.</p>
+<p>If the loser is more than 30 points behind, it is a skunk.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">Space</th><td>Mark a card for the crib, or play it</td></tr>
+<tr><th scope="row">Enter</th><td>Lay the marked cards away, play this card, go on</td></tr>
+<tr><th scope="row">G</th><td>Say go</td></tr>
+<tr><th scope="row">C</th><td>The count, and the cards that made it</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">T</th><td>The starter and whose crib it is</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>What you can do now</td></tr></tbody></table>
+<h3 id="count-the-hand">Count the hand</h3>
+<p>You hear a hand of four cards and the starter. Type how many points it is worth and press Enter. Then you hear each part of the count. If it is a crib, a flush needs all five cards.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">0 to 9</th><td>Type the points</td></tr>
+<tr><th scope="row">Enter</th><td>Answer</td></tr>
+<tr><th scope="row">Delete</th><td>Clear</td></tr>
+<tr><th scope="row">C</th><td>The cards again</td></tr></tbody></table>
+<h3 id="find-the-best-card">Find the best card</h3>
+<p>Some cards are on the table, and you hear the count. Go through your four cards with the arrow keys and press Enter on the one that brings the most points now. If two bring the same, both are right.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">Enter</th><td>Play this card</td></tr>
+<tr><th scope="row">C</th><td>The table</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Count the hand:</strong> eight hands: how many points?</li>
+<li><strong>Find the best card:</strong> eight times: which card brings the most points now?</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Cribbage</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED Cribbage by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play. You hear who deals, whose crib it is, and your six cards.</li>
+<li>Go through them with Left and Right Arrow and press Enter on two cards for the crib. At a table, mark them with Space first and then press Enter.</li>
+<li>You hear the starter. Then each card is told with the count, and points with their reason. Press Enter on the card you want to play.</li>
+<li>If no card fits under 31, press G for go.</li>
+<li>At the end each hand is told and counted part by part. The peg clicks once for each point.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">A card is played</th><td>A short tap</td></tr>
+<tr><th scope="row">Cards for the crib</th><td>Two soft flicks</td></tr>
+<tr><th scope="row">The starter</th><td>A flick and a bell</td></tr>
+<tr><th scope="row">Points</th><td>One rising click for each point, up to twelve</td></tr>
+<tr><th scope="row">Go, or a hand with nothing</th><td>Two falling beeps</td></tr>
+<tr><th scope="row">Shuffle and deal</th><td>A quick row of flicks</td></tr>
+<tr><th scope="row">You win</th><td>Six rising notes</td></tr>
+<tr><th scope="row">You lose</th><td>Four falling notes</td></tr>
+<tr><th scope="row">This cannot be done</th><td>Two soft notes, the last one lower</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-cribbage/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>

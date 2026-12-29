@@ -1,0 +1,4 @@
+Welcome to LED Cribbage! Fifteen two, fifteen four, and a pair is six. Lay two
+cards away, and race me up the board.
+
+Whose crib is it?

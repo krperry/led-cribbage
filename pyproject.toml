@@ -1,0 +1,20 @@
+[project]
+name = "led-cribbage"
+version = "1.0.0"
+description = "Six-card cribbage on a card machine of about 1982 and at a table with a peg board, for blind and sighted players"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "accessible-output2",
+    "numpy",
+    "pygame-ce",
+]
+
+[dependency-groups]
+build = [
+    "pyinstaller>=6.22.3",
+]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
