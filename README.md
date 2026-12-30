@@ -204,6 +204,82 @@ Practice is in Options, when Game type is extended.
 - **Count the hand:** eight hands: how many points?
 - **Find the best card:** eight times: which card brings the most points now?
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original cribbage
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Go through your cards, and choose one. |
+| A | Choose a card. |
+| B | Go. |
+| X | Your cards. |
+| Y | The count. |
+| Left bumper | The starter, and whose crib it is. |
+| Right bumper | What you can do now. |
+| Right trigger | Score. |
+| Right stick, left and right | Choose a character. Press the stick to type it. Choose a card. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Clear what you typed. |
+
+### Cribbage at a table
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Go through your cards. |
+| A | Lay the marked cards away, play this card, go on. |
+| B | Say go. |
+| X | Mark a card for the crib, or play it. |
+| Y | The count, and the cards that made it. |
+| Left bumper | Your cards. |
+| Right bumper | The starter and whose crib it is. |
+| Left trigger | What you can do now. |
+| Right trigger | Score. |
+
+### Count the hand
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Choose a character to type. A types it. Type the points. |
+| A | Type the character that you chose. If you chose none: Answer. |
+| Right trigger | Answer. |
+| B | Clear. |
+| X | The cards again. |
+
+### Find the best card
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Go through your cards. |
+| A | Play this card. |
+| X | The table. |
+| Y | Your cards. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Cribbage`.
@@ -266,6 +342,8 @@ on Linux and macOS, but that has not been tried.
 - `game.py`: the order of a deal, go, winning, and the computer's play
 - `handheld.py`: keys, words and picture of the original
 - `tables.py`: keys, words and sounds at the table, and the drills
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `cards.py`: cards: the deck, their names and how they look
 - `cardplay.py`: a hand to walk through, shared by the card games
