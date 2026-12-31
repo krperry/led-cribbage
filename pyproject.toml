@@ -1,6 +1,6 @@
 [project]
 name = "led-cribbage"
-version = "1.0.0"
+version = "1.1.0"
 description = "Six-card cribbage on a card machine of about 1982 and at a table with a peg board, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
